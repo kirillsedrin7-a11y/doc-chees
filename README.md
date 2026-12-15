@@ -1,3 +1,8 @@
+https://dot-chessv1.htmlkin.ru/
+
+
+
+
 DOT CHESS
 Chess, distilled to its essence.
 DOT CHESS is a single-page chess arena that pits you against adaptive bots in a visual language borrowed from the future — minimalist, monochrome, tactile. No clutter. No chrome. No noise. Just you, the board, and the machine thinking in dot-matrix silence.
